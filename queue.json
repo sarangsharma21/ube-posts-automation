@@ -54,8 +54,10 @@
     "image": "posts/ready/UbeCulture_Post_05_PhilippineTerraces.jpg",
     "caption": "From Philippine volcanic hills straight to your espresso bar.\n\nSun-grown purple yams are harvested at peak ripeness, stone-milled at low heat, and sealed fresh for single-origin purity across India.\n\nSave this to share the story behind your purple pour.\n\n#PhilippineUbe #UbeCulture #SingleOrigin #PurpleYam",
     "alt_text": "Basket of freshly harvested Philippine purple yams overlooking terraced green hillsides.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2026-11-29T13:38:35.028098+00:00",
+    "ig_media_id": "18148405003513795"
   },
   {
     "id": "post_06",
