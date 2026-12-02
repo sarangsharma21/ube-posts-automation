@@ -84,8 +84,10 @@
     "image": "posts/ready/UbeCulture_Post_08_UbePancakes.jpg",
     "caption": "Sunday brunch menus need one dish people order just for the table.\n\nTwo tablespoons of Ube Culture powder turns classic buttermilk pancake batter into a velvety purple stack with natural sweetness.\n\nSave this for your weekend brunch prep.\n\n#UbePancakes #BrunchMenu #UbeCulture #CafeFood",
     "alt_text": "Stack of purple ube pancakes topped with cream and syrup.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2026-12-02T14:53:45.126011+00:00",
+    "ig_media_id": "18098610104690762"
   },
   {
     "id": "post_09",
