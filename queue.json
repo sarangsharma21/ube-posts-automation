@@ -104,8 +104,10 @@
     "image": "posts/ready/UbeCulture_Post_10_BasqueCheesecake.jpg",
     "caption": "Caramelized top, molten purple center.\n\nUbe Basque cheesecake holds its color through high-heat baking and pairs naturally with espresso or cold brew on any dessert counter.\n\nSave this for your pastry R&D list.\n\n#UbeCheesecake #BasqueCheesecake #UbeCulture #PastryChef",
     "alt_text": "Slice of caramelized Basque cheesecake with a rich purple ube interior.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2026-12-04T13:50:48.990920+00:00",
+    "ig_media_id": "18147451936608696"
   },
   {
     "id": "post_11",
