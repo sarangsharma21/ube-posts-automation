@@ -214,8 +214,10 @@
     "image": "posts/ready/UbeCulture_Post_21_UbeMilkshake.jpg",
     "caption": "A thick purple milkshake ready in 15 seconds flat.\n\nBlend vanilla gelato, chilled milk, and 1 tbsp pure Ube Powder for instant diner creaminess with real toasted yam flavour.\n\nSave this quick summer shake recipe.\n\n#UbeMilkshake #DessertDrinks #UbeCulture #CafeMenu",
     "alt_text": "Tall fountain glass of purple ube milkshake topped with whipped cream and ube dust.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2026-12-15T14:22:26.734078+00:00",
+    "ig_media_id": "18142650343653616"
   },
   {
     "id": "post_22",
