@@ -364,8 +364,10 @@
     "image": "posts/ready/UbeCulture_Post_36_UbeHistory1900s.jpg",
     "caption": "Over a century of Filipino culinary tradition in every jar.\n\nLong before trending in specialty cafés worldwide, families across the Philippines simmered purple yam into beloved Ube Halaya jam.\n\nShare this piece of ube heritage.\n\n#UbeHalaya #UbeHistory #UbeCulture #PhilippineFood",
     "alt_text": "Stone mortar and pestle with ground purple ube powder, sliced dried yam, and whole tuber.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2026-12-30T19:53:36.382890+00:00",
+    "ig_media_id": "18122865824162162"
   },
   {
     "id": "post_37",
