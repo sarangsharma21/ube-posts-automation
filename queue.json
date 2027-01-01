@@ -384,8 +384,10 @@
     "image": "posts/ready/UbeCulture_Post_38_UbeProteinShake.jpg",
     "caption": "Post-workout recovery without artificial berry flavours.\n\nBlend 1 scoop vanilla whey, 1 tsp Ube Powder, and frozen banana for complex carbs, potassium, and plant antioxidants.\n\nSave this shake for after your next session.\n\n#UbeProteinShake #FitnessFuel #UbeCulture #CleanNutrition",
     "alt_text": "Dark slate table with a purple ube blueberry protein smoothie beside a matte black shaker bottle.",
-    "status": "pending",
-    "scheduled_for": ""
+    "status": "published",
+    "scheduled_for": "",
+    "published_at": "2027-01-01T20:18:40.532262+00:00",
+    "ig_media_id": "18089806733726701"
   },
   {
     "id": "post_39",
